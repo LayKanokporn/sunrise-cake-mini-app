@@ -1,5 +1,7 @@
 # Sunrise Cake Cafe — LINE Mini App
 
+![React](https://img.shields.io/badge/React-61dafb?logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646cff?logo=vite&logoColor=white) ![LINE LIFF](https://img.shields.io/badge/LINE_LIFF-06c755?logo=line&logoColor=white) ![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285f4?logo=google&logoColor=white)
+
 ระบบรับออเดอร์เค้กผ่าน LINE OA ของร้าน SUNRISE CAKE CAFE
 React + Vite + LIFF + Google Apps Script + Google Sheet · Host บน Vercel
 
